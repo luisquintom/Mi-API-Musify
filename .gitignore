@@ -1,0 +1,9 @@
+# Ignorar la carpeta del entorno virtual
+venv/
+
+# Ignorar archivos de caché de Python
+__pycache__/
+*.py[cod]
+
+# Ignorar el archivo de configuración del entorno virtual que quedó fuera
+pyvenv.cfg
