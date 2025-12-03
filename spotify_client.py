@@ -29,7 +29,7 @@ class SpotifyClient:
             return response.json()["access_token"]
 
     def buscar_cancion(self, consulta: str):
-        token = self.obtener_token() # Obtenemos un token fresco
+        token = self.obtener_token() # Obtenemos un token
         
         headers = {"Authorization": f"Bearer {token}"}
         params = {
