@@ -3,8 +3,8 @@ import base64
 
 # ---  ---
 
-CLIENT_ID = "5d4f718f342d4fa09b42e4e302980b7d"
-CLIENT_SECRET = "c54515e780124752824fc679397a916d"
+CLIENT_ID = "5d4f718f342d4fa09b42e4e3029xxxxx"
+CLIENT_SECRET = "c54515e780124752824fc679397axxxxx"
 
 class SpotifyClient:
     def __init__(self):
